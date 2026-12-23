@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Acquire Gold, Silver, Coins & Supplies | Tangible Knowledge",
+  title: "Acquire Gold, Silver, Coins & Supplies",
   description:
     "Explore education-first resource categories for gold, silver, coins, books, storage, and collecting supplies.",
 };
@@ -12,7 +12,7 @@ export default function AcquirePage() {
           <p className="eyebrow">ACQUIRE</p>
           <h1>Buy with confidence.</h1>
           <p className="lede">
-            Tangible Knowledge helps readers compare gold, silver, books, coin
+            Tangible Value helps readers compare gold, silver, books, coin
             supplies, and related resources before making a purchase.
           </p>
         </div>
@@ -27,7 +27,7 @@ export default function AcquirePage() {
         </p>
       </section>
 
-      <section className="pillars">
+      <section className="newsletter">\n        <p className="eyebrow">Trusted Sources</p>\n        <h2>Know what’s worth buying.</h2>\n        <p>Ten practical guides to collector tools, storage, books, documentation and comparing sellers.</p>\n        <a href="/acquire/trusted-sources" className="button primary">Explore Trusted Sources</a>\n      </section>\n\n      <section className="pillars">
         <a className="card" href="/acquire/gold">
           <p className="eyebrow">Gold</p>
           <h2>Gold Coins & Fractional Gold</h2>
@@ -60,7 +60,7 @@ export default function AcquirePage() {
       <section className="newsletter">
         <h2>Affiliate disclosure</h2>
         <p>
-          Tangible Knowledge may earn commissions from qualifying purchases. Our
+          Tangible Value may earn commissions from qualifying purchases. Our
           recommendations are intended to support education, comparison, and
           informed decision-making.
         </p>
